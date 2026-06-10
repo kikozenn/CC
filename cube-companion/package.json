@@ -1,0 +1,13 @@
+{
+  "name": "cube-companion",
+  "version": "1.0.0",
+  "description": "Desktop companion app for the Companion Cube",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^31.0.0",
+    "serialport": "^12.0.0"
+  }
+}

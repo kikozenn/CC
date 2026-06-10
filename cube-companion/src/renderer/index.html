@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Companion Cube</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div>
+          <h1>Companion Cube</h1>
+          <p>Desktop companion for the cube + ChatGPT telemetry</p>
+        </div>
+        <div class="status-pill" id="serverStatus">Server ready</div>
+      </header>
+
+      <section class="grid">
+        <div class="card">
+          <h2>Cube Connection</h2>
+          <div class="row">
+            <button id="refreshPortsBtn">Refresh ports</button>
+            <button id="disconnectBtn">Disconnect</button>
+          </div>
+          <div class="row">
+            <select id="portSelect"></select>
+            <button id="connectBtn">Connect</button>
+          </div>
+          <div id="serialStatus" class="mono muted">No serial activity yet</div>
+        </div>
+
+        <div class="card">
+          <h2>Latest Telemetry</h2>
+          <div id="telemetrySummary" class="mono muted">Waiting for ChatGPT telemetry…</div>
+        </div>
+
+        <div class="card">
+          <h2>Manual Test</h2>
+          <div class="row">
+            <button data-test="idle">Idle</button>
+            <button data-test="thinking">Thinking</button>
+            <button data-test="writing">Writing</button>
+          </div>
+          <div class="row">
+            <button data-test="load">Load warning</button>
+            <button data-test="spiral">Positional warning</button>
+            <button data-test="x">Critical context</button>
+          </div>
+        </div>
+
+        <div class="card span-2">
+          <h2>Event Log</h2>
+          <pre id="eventLog" class="log"></pre>
+        </div>
+      </section>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
