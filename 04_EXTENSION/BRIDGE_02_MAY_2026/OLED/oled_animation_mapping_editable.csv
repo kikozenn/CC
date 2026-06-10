@@ -1,0 +1,9 @@
+OLED behavior,What it currently means,Research basis,Confidence
+Calm hover,Idle / no active output,design only,high
+Narrow scan,Reading / intake,design only,high
+Upward small eyes,Thinking / waiting,design only,medium
+Pulsing energetic eyes,Writing / streaming,design only,high
+Heavy droop,Load burden,research-informed,medium
+Distressed searching,Positional risk,directly research-backed,high
+Sluggish / overloaded,Effective-context risk,research-informed,medium-high
+Tired opening,Heavy first turn,project design choice,high

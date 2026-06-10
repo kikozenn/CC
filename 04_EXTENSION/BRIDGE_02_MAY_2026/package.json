@@ -1,0 +1,9 @@
+{
+  "name": "chatgpt-arduino-bridge",
+  "version": "1.0.0",
+  "main": "bridge.js",
+  "type": "commonjs",
+  "dependencies": {
+    "serialport": "^12.0.0"
+  }
+}
